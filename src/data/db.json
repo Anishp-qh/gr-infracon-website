@@ -1,0 +1,325 @@
+{
+  "projects": [
+    {
+      "id": "vasavi-urban",
+      "title": "Vasavi Urban",
+      "category": "Residential",
+      "type": "ongoing",
+      "location": "Bachupally, Hyderabad",
+      "area": "5.1 Million Sq Ft",
+      "value": "₹ 857 Cr",
+      "units": "3726",
+      "startDate": "April 2021",
+      "completionDate": "December 2026",
+      "progress": 70,
+      "contractType": "General contract (Turnkey)",
+      "description": "Vasavi Urban is a massive high-rise residential project located in Bachupally, Hyderabad. Spanning across a built-up area of 5.1 Million Sq Ft, the project is structured with 12 towering structures of 2B+Stilt+23 Floors configuration, incorporating 3,726 premium flats.",
+      "challenges": "Managing massive logistics and concrete supply for a 12-tower project with 23 typical floors simultaneously, while adhering to stringent green building standards.",
+      "solutions": "Established a dedicated batching plant on-site, including a Conmat 75 Cum and Schwing Stetter plants. Deployed 8 tower cranes and 10 concrete pumps with 100m vertical pumping capability to maintain continuous concrete flow.",
+      "towers": "12 Towers (2B+Stilt+23 Floors)",
+      "concreteVolume": "2,60,000 cum (Total Project) | 2,50,000 cum (Executed)",
+      "steelQty": "25,500 Mt (Total Project) | 24,764 Mt (Executed)",
+      "images": [
+        "/uploads/WhatsApp_Image_2026-06-12_at_18_45_29-1782474906234.jpeg"
+      ]
+    },
+    {
+      "id": "vasavi-crowneast",
+      "title": "Vasavi Crowneast",
+      "category": "Residential",
+      "type": "completed",
+      "location": "Hyderabad",
+      "area": "8 Lakhs Sq Ft",
+      "value": "₹ 105 Cr",
+      "units": "340",
+      "startDate": "February 2023",
+      "completionDate": "May 2025",
+      "progress": 100,
+      "contractType": "Shell and core works",
+      "description": "Vasavi Crowneast is a premium residential high-rise structure of 3B+S+33 Floors. The project offers luxury living spaces with robust shell and core engineering designed for longevity.",
+      "challenges": "Constructing a 33-floor high-rise within a tight schedule while executing deep basement works (3 Basements + Stilt).",
+      "solutions": "Utilized high-performance concrete mix designs and automated formwork systems to achieve rapid slab cycles in typical floors.",
+      "concreteVolume": "N/A",
+      "steelQty": "N/A",
+      "towers": "1 Tower (3B+S+33 Floors)",
+      "images": [
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "gitam-residence",
+      "title": "Gitam Residence Project",
+      "category": "Residential",
+      "type": "completed",
+      "location": "Hyderabad",
+      "area": "5 Lakhs Sq Ft",
+      "value": "₹ 75 Cr",
+      "units": "164",
+      "startDate": "June 2023",
+      "completionDate": "June 2025",
+      "progress": 100,
+      "contractType": "Shell and core works",
+      "description": "GITAM Residence Project is a premium high-rise tower containing 164 luxury units built on a shell-and-core contract configuration of 1B+G+21 Floors.",
+      "challenges": "Executing vertical extensions and complex cantilevers while ensuring high structural stability and premium surface finish.",
+      "solutions": "Specialized shuttering engineering was deployed using premium plywood and steel frameworks, resulting in clean raw concrete aesthetics.",
+      "concreteVolume": "N/A",
+      "steelQty": "N/A",
+      "towers": "1 Tower (1B+G+21 Floors)",
+      "images": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "world-of-gardens",
+      "title": "World of Gardens, Trendsquares",
+      "category": "Residential",
+      "type": "ongoing",
+      "location": "Sadaramangala, KR Puram, Bengaluru",
+      "area": "20 Lakhs Sq Ft",
+      "value": "₹ 217 Cr",
+      "units": "630",
+      "startDate": "October 2025",
+      "completionDate": "October 2027",
+      "progress": 25,
+      "contractType": "Shell and core works",
+      "description": "World of Gardens is a global-themed premium residential community in Sadaramangala, Bengaluru. The development comprises 4 towers (2B+G+35 Floors) and an expansive club house (2B+7 Floors) featuring luxe non-facing units.",
+      "challenges": "Constructing deep double-basement foundations in high water-table areas in Bengaluru, alongside an intricate 7-story club house layout.",
+      "solutions": "Implemented active dewatering systems and reinforced secant piling walls. Conducted mass concrete rafts using high-capacity batching plants to lay foundation grids.",
+      "concreteVolume": "N/A",
+      "steelQty": "N/A",
+      "towers": "4 Towers (2B+G+35 Floors) | Club House (2B+7 Floors)",
+      "images": [
+        "https://images.unsplash.com/photo-1582407947304-fd86f028f716?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=800&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "vajra-west-city",
+      "title": "Vajra West City",
+      "category": "Residential",
+      "type": "ongoing",
+      "location": "Kollur, Hyderabad",
+      "area": "62 Lakhs Sq Ft",
+      "value": "₹ 670 Cr",
+      "units": "2128",
+      "startDate": "October 2025",
+      "completionDate": "October 2028",
+      "progress": 15,
+      "contractType": "Shell and core works",
+      "description": "Vajra West City is an ultra-premium high-rise township in Kollur, Hyderabad. Spanning a mammoth 62 Lakhs Sq Ft of built up area, it hosts 2,128 residential units configured across 6 colossal towers of 4B+G+38 Floors.",
+      "challenges": "Managing deep excavation for 4 basements (4B) and constructing structural rafts for 38-floor towers in tricky soil profiles.",
+      "solutions": "Utilized soil anchors, contiguous pile walls, and advanced structural health monitoring instrumentation to secure excavation zones prior to tower raft pouring.",
+      "concreteVolume": "N/A",
+      "steelQty": "N/A",
+      "towers": "6 Towers (4B+G+38 Floors) | Club House (4B+7 Floors)",
+      "images": [
+        "https://images.unsplash.com/photo-1428360931159-e341ffecb304?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "myhome-ankura",
+      "title": "Myhome Ankura",
+      "category": "Residential (Villas)",
+      "type": "completed",
+      "location": "Tellapur, Hyderabad",
+      "area": "4 Lakhs Sq Ft + 60k Sq Ft (Club)",
+      "value": "₹ 50 Cr",
+      "units": "72",
+      "startDate": "N/A",
+      "completionDate": "Completed",
+      "progress": 100,
+      "contractType": "Shell and core works",
+      "description": "Myhome Ankura is a premium villa township in Tellapur, Hyderabad. The development consists of 72 luxury villas (each around 4,500 Sq Ft) and a state-of-the-art Club Ankura spanning 60,000 Sq Ft.",
+      "challenges": "Maintaining uniform quality craftsmanship across 72 independent villas simultaneously within a tight 18-month schedule.",
+      "solutions": "Divided the site layout into 4 independent execution zones, each under dedicated structural and finishing supervisors, to ensure simultaneous standardized workflows.",
+      "concreteVolume": "N/A",
+      "steelQty": "N/A",
+      "towers": "72 Luxury Villas | 1 Club House",
+      "images": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?q=80&w=800&auto=format&fit=crop"
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "name": "Anish",
+      "email": "anishpalacherla@gmail.com",
+      "phone": "9606393213",
+      "subject": "Residential High-Rise",
+      "project": "General Inquiry",
+      "message": "hi",
+      "id": "inq-1782475034439",
+      "status": "new",
+      "createdAt": "2026-06-26T11:57:14.439Z"
+    },
+    {
+      "id": "inq-1",
+      "name": "Rohan Mehta",
+      "email": "rohan@mehtainfra.com",
+      "phone": "+91 98765 43210",
+      "subject": "Commercial Tower Contracting",
+      "project": "General Inquiries",
+      "message": "We are planning to build an 18-story office complex in Gachibowli. We would like to connect with your estimating team to share the drawings.",
+      "status": "new",
+      "createdAt": "2026-06-10T12:00:00.000Z"
+    },
+    {
+      "id": "inq-2",
+      "name": "Kavitha Reddy",
+      "email": "kavitha.reddy@gmail.com",
+      "phone": "+91 99887 76655",
+      "subject": "Residential Villa Shell & Core",
+      "project": "Myhome Ankura",
+      "message": "Looking to verify if your shell & core villa contracts support personalized architectural modifications during structural casting.",
+      "status": "contacted",
+      "createdAt": "2026-06-09T08:30:00.000Z"
+    }
+  ],
+  "machinery": [
+    {
+      "category": "Concreting Machinery",
+      "items": [
+        {
+          "name": "Conmat 75 Cum Batching Plant",
+          "count": 1
+        },
+        {
+          "name": "Ajax 60 Cum Batching Plant",
+          "count": 1
+        },
+        {
+          "name": "Schwing Stetter H1J 60 Cum Batching plant",
+          "count": 1
+        },
+        {
+          "name": "Schwing Stetter 30 Cum Batching plant",
+          "count": 2
+        },
+        {
+          "name": "SPB 36 Mtr Boom Placers",
+          "count": 4
+        },
+        {
+          "name": "SPB 33 Mtr Boom Placers",
+          "count": 4
+        },
+        {
+          "name": "Silos of 200 MT Capacity",
+          "count": 3
+        },
+        {
+          "name": "Silos of 150 MT Capacity",
+          "count": 8
+        },
+        {
+          "name": "Transit Mixture of 7 cum",
+          "count": 14
+        },
+        {
+          "name": "Schwing Stetter Boom Placer 36 mts & Lorry",
+          "count": 1
+        },
+        {
+          "name": "Concrete Pumps of 100mts vertical pumping",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "category": "Lifting Machinery",
+      "items": [
+        {
+          "name": "Tower Cranes",
+          "count": 8
+        },
+        {
+          "name": "JCB 3DX Model",
+          "count": 3
+        },
+        {
+          "name": "Wheel Loader",
+          "count": 5
+        },
+        {
+          "name": "SRP's (Suspended Rope Platforms)",
+          "count": 30
+        },
+        {
+          "name": "Mobile Crane",
+          "count": 2
+        },
+        {
+          "name": "Weigh Bridge of 100 MT Capacity",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "category": "Other Machinery",
+      "items": [
+        {
+          "name": "Passenger / Material Hoists",
+          "count": 7
+        },
+        {
+          "name": "Bar bending and cutting machines",
+          "count": 19
+        }
+      ]
+    }
+  ],
+  "manpower": [
+    {
+      "role": "Shuttering (Carpenters & Helpers)",
+      "count": 500
+    },
+    {
+      "role": "Reinforcement (Fitters & Helpers)",
+      "count": 300
+    },
+    {
+      "role": "Masons",
+      "count": 400
+    },
+    {
+      "role": "Unskilled Workers",
+      "count": 360
+    }
+  ],
+  "team": [
+    {
+      "name": "Mr. Brahmaji Gadde",
+      "role": "Managing Director",
+      "email": "brahmaji@grinfra.co.in",
+      "phone": "9441134567"
+    },
+    {
+      "name": "Mr. Suresh Babu Achanta",
+      "role": "Executive Director",
+      "email": "achantasuresh@gmail.com",
+      "phone": "9551656789"
+    },
+    {
+      "name": "Mr. Ramachandra Gadde",
+      "role": "G.M, Admin & Purchase Manager",
+      "email": "ram@grinfra.co.in",
+      "phone": "9962680367"
+    },
+    {
+      "name": "Mr. Durga Rao Surisetty",
+      "role": "GM (Projects)",
+      "email": "durga@grinfra.co.in",
+      "phone": "9581685253"
+    },
+    {
+      "name": "Mr. Umar",
+      "role": "DGM",
+      "email": "mohdumar456@gmail.com",
+      "phone": "9030801232"
+    }
+  ]
+}
